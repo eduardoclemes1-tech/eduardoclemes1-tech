@@ -9,9 +9,7 @@
 <!-- BIRTH_DATE:2006-08-23 -->
 - 🎂 **Minha idade:** <!-- AGE_START -->20<!-- AGE_END --> anos 
 - 🇧🇷 **Nacionalidade:** Brasileiro
-- 💻 **Foco:** Aplicativos nativos para Windows (**C# / WPF / .NET 8**), e Web (**TypeScript / JavaScript**)
-- 🚀 **Mentalidade:** Sempre explorando novas tecnologias e criando ferramentas práticas do zero.
-
+- 
 ## 📬 Contato
 
 [![Email](https://img.shields.io/badge/Email-eduardoclemes1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=eduardoclemes1@gmail.com&su=Vi%20seu%20GitHub!&body=Ol%C3%A1%20Eduardo%2C%20vi%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar.)
