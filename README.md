@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0284c7&height=200&section=header&text=Eduardo%20Costa%20Lemes&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Desktop%2C%20Mobile%20%26%20Web&descAlignY=58&descSize=16" width="100%" alt="Eduardo Costa Lemes" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Sempre aprendendo coisas novas %E2%9A%A1;Desenvolvendo+para+Android+com+Kotlin+%26+Web+com+TS%2FJS+%F0%9F%9A%80;Sempre+transformando+ideias+em+software+r%C3%A1pido+e+%C3%BAtil+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Sempre+aprendendo+coisas+novas+%E2%9A%A1;Sempre+transformando+ideias+em+software+r%C3%A1pido+e+%C3%BAtil+%E2%9C%A8" alt="Typing SVG" />
 </div>
 
 ## 🌟 Sobre Mim
