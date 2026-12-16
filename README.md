@@ -57,7 +57,7 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Estat%C3%ADsticas%20de%20Eduardo&show_icons=true&count_private=true&bg_color=1e2433&border_color=cbd5e1&title_color=38bdf8&icon_color=79dafa&text_color=f8fafc&ring_color=38bdf8&border_radius=8&locale=pt-br" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Estat%C3%ADsticas%20de%20Eduardo&show_icons=true&count_private=true&bg_color=ffffff&border_color=cbd5e1&title_color=0284c7&icon_color=0ea5e9&text_color=1e293b&ring_color=0284c7&border_radius=8&locale=pt-br" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Estat%C3%ADsticas%20de%20Eduardo&show_icons=true&count_private=true&bg_color=ffffff&border_color=cbd5e1&title_color=0284c7&icon_color=0ea5e9&text_color=1e293b&ring_color=0284c7&border_radius=8&locale=pt-br" />
     <img height="185" alt="Estatísticas de Eduardo" src="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Estat%C3%ADsticas%20de%20Eduardo&show_icons=true&count_private=true&bg_color=1e2433&border_color=cbd5e1&title_color=38bdf8&icon_color=79dafa&text_color=f8fafc&ring_color=38bdf8&border_radius=8&locale=pt-br" />
   </picture>
 </div>
