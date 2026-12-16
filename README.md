@@ -47,28 +47,6 @@
 | :--- | :--- |
 | ⚡ **[Zefir](https://github.com/eduardoclemes1-tech/zefir)** | Otimizador completo, Modo Game e limpador 100% nativo para Windows 10/11 (`C# · WPF · .NET 8`) |
 | 📋 **[Clips](https://github.com/eduardoclemes1-tech/clips)** | Gerenciador inteligente de clipboard e snippets nativo com SQLite e OCR (`C# · WPF · SQLite`) |
-| 📱 **[Shiori App](https://github.com/eduardoclemes1-tech/shiori-app)** | Aplicativo Android open source e extensível para leitura e organização de obras (`Kotlin · Android`) |
 | 🧰 **[KlinWin](https://github.com/eduardoclemes1-tech/klinwin)** | Kit portátil de manutenção, debloat seguro e políticas de grupo para Windows (`C# · WPF · .NET 8`) |
-
-## 📊 Estatísticas no GitHub
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Resumo%20no%20GitHub&show_icons=true&count_private=true&hide=prs,issues,contribs&rank_icon=github&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&ring_color=38bdf8&border_radius=12&locale=pt-br" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Resumo%20no%20GitHub&show_icons=true&count_private=true&hide=prs,issues,contribs&rank_icon=github&card_width=390&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&icon_color=4f46e5&text_color=1e293b&ring_color=0284c7&border_radius=12&locale=pt-br" />
-    <img height="150" alt="Resumo no GitHub" src="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Resumo%20no%20GitHub&show_icons=true&count_private=true&hide=prs,issues,contribs&rank_icon=github&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&ring_color=38bdf8&border_radius=12&locale=pt-br" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=e2e8f0&border_radius=12&locale=pt-br" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&card_width=390&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&text_color=1e293b&border_radius=12&locale=pt-br" />
-    <img height="150" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=e2e8f0&border_radius=12&locale=pt-br" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&card_width=800&background=0d1117&border=1e293b&stroke=1e293b&ring=38bdf8&fire=818cf8&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&border_radius=12&locale=pt_BR" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&card_width=800&background=ffffff&border=e2e8f0&stroke=e2e8f0&ring=0284c7&fire=4f46e5&currStreakNum=0f172a&sideNums=1e293b&currStreakLabel=0284c7&sideLabels=475569&dates=64748b&border_radius=12&locale=pt_BR" />
-    <img alt="Sequência de Contribuições" src="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&card_width=800&background=0d1117&border=1e293b&stroke=1e293b&ring=38bdf8&fire=818cf8&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&border_radius=12&locale=pt_BR" />
-  </picture>
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:312e81,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
