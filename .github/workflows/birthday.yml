@@ -1,0 +1,64 @@
+name: Atualizar Idade Automaticamente
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-age:
+    name: Calcular e Atualizar Idade
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Calcular idade e atualizar README
+        id: calc
+        shell: python3 {0}
+        run: |
+          from datetime import date, datetime
+          import os
+          import re
+          from zoneinfo import ZoneInfo
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          match = re.search(r"BIRTH_DATE:(\d{4}-\d{2}-\d{2})", content)
+          if not match:
+              raise SystemExit("BIRTH_DATE não encontrada no README.md")
+
+          birth = date.fromisoformat(match.group(1))
+          today = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+          age = today.year - birth.year - ((today.month, today.day) < (birth.month, birth.day))
+
+          updated, count = re.subn(
+              r"<!-- AGE_START -->\d+<!-- AGE_END -->",
+              f"<!-- AGE_START -->{age}<!-- AGE_END -->",
+              content,
+          )
+          if count == 0:
+              raise SystemExit("Marcadores AGE_START/AGE_END não encontrados no README.md")
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"age={age}\n")
+          print(f"Data atual (America/Sao_Paulo): {today.isoformat()} | Idade calculada: {age}")
+
+      - name: Commit e push se a idade mudou
+        run: |
+          if git diff --quiet README.md; then
+            echo "Nenhuma mudança na idade. Commit não necessário."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "🎂 Parabéns pelos ${{ steps.calc.outputs.age }} anos!"
+            git push
+          fi

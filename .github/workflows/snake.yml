@@ -1,0 +1,55 @@
+name: Atualizar Cobrinha Diária
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  update:
+    name: Gerar SVG da Cobrinha
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Gerar cor vibrante do dia
+        id: color
+        shell: python3 {0}
+        run: |
+          import colorsys
+          import os
+          import random
+
+          h = random.random()
+          s = random.uniform(0.80, 0.98)
+          l = random.uniform(0.52, 0.62)
+          r, g, b = [round(c * 255) for c in colorsys.hls_to_rgb(h, l, s)]
+          daily_color = f"#{r:02x}{g:02x}{b:02x}"
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"DAILY_COLOR={daily_color}\n")
+          print(f"Cor gerada hoje: {daily_color}")
+
+      - name: Gerar SVGs da cobrinha
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=${{ steps.color.outputs.DAILY_COLOR }}
+            dist/github-snake-light.svg?palette=github-light&color_snake=${{ steps.color.outputs.DAILY_COLOR }}
+
+      - name: Publicar na branch output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "chore: atualizar cobrinha (${{ steps.color.outputs.DAILY_COLOR }})"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output:output
