@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0284c7&height=200&section=header&text=Eduardo%20Costa%20Lemes&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Desktop%2C%20Mobile%20%26%20Web&descAlignY=58&descSize=16" width="100%" alt="Eduardo Costa Lemes" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0284c7&height=200&section=header&text=Eduardo%20Costa%20Lemes&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Sempre%20aprendendo%20%E2%80%A2%20Windows%20e%20Web&descAlignY=58&descSize=16" width="100%" alt="Eduardo Costa Lemes" />
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Sempre+aprendendo+coisas+novas+%E2%9A%A1;Sempre+transformando+ideias+em+software+r%C3%A1pido+e+%C3%BAtil+%E2%9C%A8" alt="Typing SVG" />
@@ -54,20 +54,20 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&show_icons=true&count_private=true&theme=tokyonight&border_radius=10&locale=pt-br" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&show_icons=true&count_private=true&theme=default&border_radius=10&locale=pt-br" />
-    <img height="175" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&show_icons=true&count_private=true&theme=tokyonight&border_radius=10&locale=pt-br" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Resumo%20no%20GitHub&show_icons=true&count_private=true&hide=prs,issues,contribs&rank_icon=github&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&ring_color=38bdf8&border_radius=12&locale=pt-br" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Resumo%20no%20GitHub&show_icons=true&count_private=true&hide=prs,issues,contribs&rank_icon=github&card_width=390&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&icon_color=4f46e5&text_color=1e293b&ring_color=0284c7&border_radius=12&locale=pt-br" />
+    <img height="150" alt="Resumo no GitHub" src="https://github-readme-stats.vercel.app/api?username=eduardoclemes1-tech&custom_title=Resumo%20no%20GitHub&show_icons=true&count_private=true&hide=prs,issues,contribs&rank_icon=github&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&ring_color=38bdf8&border_radius=12&locale=pt-br" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=8&theme=tokyonight&border_radius=10&locale=pt-br" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=8&theme=default&border_radius=10&locale=pt-br" />
-    <img height="175" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=8&theme=tokyonight&border_radius=10&locale=pt-br" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=e2e8f0&border_radius=12&locale=pt-br" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&card_width=390&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&text_color=1e293b&border_radius=12&locale=pt-br" />
+    <img height="150" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&card_width=390&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=e2e8f0&border_radius=12&locale=pt-br" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&theme=tokyonight&border_radius=10&locale=pt_BR" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&theme=default&border_radius=10&locale=pt_BR" />
-    <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&theme=tokyonight&border_radius=10&locale=pt_BR" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&card_width=800&background=0d1117&border=1e293b&stroke=1e293b&ring=38bdf8&fire=818cf8&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&border_radius=12&locale=pt_BR" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&card_width=800&background=ffffff&border=e2e8f0&stroke=e2e8f0&ring=0284c7&fire=4f46e5&currStreakNum=0f172a&sideNums=1e293b&currStreakLabel=0284c7&sideLabels=475569&dates=64748b&border_radius=12&locale=pt_BR" />
+    <img alt="Sequência de Contribuições" src="https://streak-stats.demolab.com/?user=eduardoclemes1-tech&card_width=800&background=0d1117&border=1e293b&stroke=1e293b&ring=38bdf8&fire=818cf8&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&border_radius=12&locale=pt_BR" />
   </picture>
 </div>
 
