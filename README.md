@@ -52,7 +52,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&bg_color=1e2433&border_color=cbd5e1&title_color=38bdf8&text_color=f8fafc&border_radius=8&locale=pt-br" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&bg_color=ffffff&border_color=cbd5e1&title_color=0284c7&text_color=1e293b&border_radius=8&locale=pt-br" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&bg_color=ffffff&border_color=cbd5e1&title_color=0284c7&text_color=1e293b&border_radius=8&locale=pt-br" />
     <img height="185" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardoclemes1-tech&layout=compact&langs_count=6&hide=batchfile,shell&bg_color=1e2433&border_color=cbd5e1&title_color=38bdf8&text_color=f8fafc&border_radius=8&locale=pt-br" />
   </picture>
   <picture>
